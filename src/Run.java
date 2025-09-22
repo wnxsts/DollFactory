@@ -1,8 +1,6 @@
 public class Run {
 
     public void demoAll() {
-        System.out.println("=== Barbie & Monster High Factory Demo ===");
-
         DollFactory factory = new DollFactory();
         Doll barbie = factory.create(DollFactory.Type.BARBIE);
         Doll monster = factory.create(DollFactory.Type.MONSTER_HIGH);
